@@ -1,0 +1,12 @@
+{
+  "name": "selma-zerrougui-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio - Paid Media Specialist",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && npx serve dist",
+    "deploy": "npx vercel --prod"
+  }
+}
